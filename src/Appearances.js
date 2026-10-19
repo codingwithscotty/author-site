@@ -2,15 +2,6 @@ import React from "react";
 
 const appearances = [
   {
-    date: "October 16 - 18, 2026",
-    title: "Carlisle Comic Con",
-    venue: "Carlisle Expo Center",
-    addressLine1: "100 K St",
-    addressLine2: "Carlisle, PA 17013",
-    startDate: "2026-10-16",
-    endDate: "2026-10-18",
-  },
-  {
     date: "October 24 - 25, 2026",
     title: "Frightreads Book Festival",
     venue: "Howard County Fairgrounds",
