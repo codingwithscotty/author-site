@@ -1,7 +1,7 @@
 import React from "react";
 
 const appearances = [
-  {
+  /*{
     date: "October 24 - 25, 2026",
     title: "Frightreads Book Festival",
     venue: "Howard County Fairgrounds",
@@ -9,7 +9,7 @@ const appearances = [
     addressLine2: "West Friendship, MD 21794",
     startDate: "2026-10-24",
     endDate: "2026-10-25",
-  },
+  },*/
 ];
 
 function formatGoogleDateRange(startDate, endDate) {
