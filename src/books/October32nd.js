@@ -10,7 +10,7 @@ const bookDetails = [
   { label: "Pages", value: "399" },
 ];
 
-export default function TheClownOnMapleStreet() {
+export default function October32nd() {
   return (
     <section className="book-page book-page-blur">
       <style>{`
