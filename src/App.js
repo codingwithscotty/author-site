@@ -23,6 +23,7 @@ import TheHarvestMoonWitch from "./books/TheHarvestMoonWitch";
 import TheVampireThatDreadedSundown from "./books/TheVampireThatDreadedSundown";
 import TheAntiqueDoll from "./books/TheAntiqueDoll";
 import BloodMoon from "./books/BloodMoon";
+import October32nd from "./books/October32nd";
 import TheHauntedHouse from "./books/TheHauntedHouse";
 import FudgeLiesAndAlibis from "./books/FudgeLiesAndAlibis";
 import TrufflesAndTreachery from "./books/TrufflesAndTreachery";
@@ -589,6 +590,14 @@ function BloodMoonPage({ isExiting, routeKey, onNavigateStart }) {
   );
 }
 
+function October32ndPage({ isExiting, routeKey, onNavigateStart }) {
+  return (
+    <Layout isExiting={isExiting} routeKey={routeKey} onNavigateStart={onNavigateStart}>
+      <October32nd />
+    </Layout>
+  );
+}
+
 function TheHauntedHousePage({ isExiting, routeKey, onNavigateStart }) {
   return (
     <Layout isExiting={isExiting} routeKey={routeKey} onNavigateStart={onNavigateStart}>
@@ -755,6 +764,10 @@ return (
     <Route
       path="/books/blood-moon"
       element={<BloodMoonPage {...routeProps} />}
+    />
+    <Route
+      path="/books/october-32nd"
+      element={<October32ndPage {...routeProps} />}
     />
     <Route
       path="/books/the-haunted-house"

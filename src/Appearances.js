@@ -1,15 +1,15 @@
 import React from "react";
 
 const appearances = [
-  /*{
-    date: "October 24 - 25, 2026",
-    title: "Frightreads Book Festival",
-    venue: "Howard County Fairgrounds",
-    addressLine1: "2210 Fairgrounds Rd",
-    addressLine2: "West Friendship, MD 21794",
-    startDate: "2026-10-24",
-    endDate: "2026-10-25",
-  },*/
+  {
+    date: "October 15 - 17, 2027",
+    title: "Carlisle Comic Con",
+    venue: "Carlisle Expo Center",
+    addressLine1: "100 K St",
+    addressLine2: "Carlisle, PA 17013",
+    startDate: "2027-10-15",
+    endDate: "2027-10-17",
+  },
 ];
 
 function formatGoogleDateRange(startDate, endDate) {
