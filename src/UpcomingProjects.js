@@ -1,24 +1,18 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import theHauntedHouse from "./images/TheHauntedHouse.jpg";
+import theMortician from "./images/TheMortician.png";
 import aShardOfSweetness from "./images/AShardOfSweetness.png";
-import ageOfConflict from "./images/AgeOfConflict.png";
 
 const upcomingBooks = [
   {
-    title: "The Haunted House",
-    to: "/books/the-haunted-house",
-    cover: theHauntedHouse,
+    title: "The Mortician",
+    to: "/books/the-mortician",
+    cover: theMortician,
   },
   {
     title: "A Shard of Sweetness",
     to: "/books/a-shard-of-sweetness",
     cover: aShardOfSweetness,
-  },
-  {
-    title: "Age of Conflict",
-    to: "/books/age-of-conflict",
-    cover: ageOfConflict,
   },
 ];
 

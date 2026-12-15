@@ -24,7 +24,7 @@ import TheVampireThatDreadedSundown from "./books/TheVampireThatDreadedSundown";
 import TheAntiqueDoll from "./books/TheAntiqueDoll";
 import BloodMoon from "./books/BloodMoon";
 import October32nd from "./books/October32nd";
-import TheHauntedHouse from "./books/TheHauntedHouse";
+import TheMortician from "./books/TheMortician";
 import FudgeLiesAndAlibis from "./books/FudgeLiesAndAlibis";
 import TrufflesAndTreachery from "./books/TrufflesAndTreachery";
 import AShardOfSweetness from "./books/AShardOfSweetness";
@@ -598,10 +598,10 @@ function October32ndPage({ isExiting, routeKey, onNavigateStart }) {
   );
 }
 
-function TheHauntedHousePage({ isExiting, routeKey, onNavigateStart }) {
+function TheMorticianPage({ isExiting, routeKey, onNavigateStart }) {
   return (
     <Layout isExiting={isExiting} routeKey={routeKey} onNavigateStart={onNavigateStart}>
-      <TheHauntedHouse />
+      <TheMortician />
     </Layout>
   );
 }
@@ -770,8 +770,8 @@ return (
       element={<October32ndPage {...routeProps} />}
     />
     <Route
-      path="/books/the-haunted-house"
-      element={<TheHauntedHousePage {...routeProps} />}
+      path="/books/the-mortician"
+      element={<TheMorticianPage {...routeProps} />}
     />
     <Route
       path="/books/fudge-lies-and-alibis"
