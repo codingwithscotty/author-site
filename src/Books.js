@@ -7,6 +7,7 @@ import harvestMoonWitch from "./images/TheHarvestMoonWitch.jpg";
 import vampireThatDreadedSundown from "./images/TheVampireThatDreadedSundown.jpeg";
 import antiqueDoll from "./images/TheAntiqueDoll.jpeg";
 import bloodMoon from "./images/BloodMoon.jpg";
+import october32nd from "./images/October32nd.jpg";
 
 import fudgeLiesAndAlibis from "./images/FudgeLiesAndAlibis.jpg";
 import trufflesAndTreachery from "./images/TrufflesAndTreachery.jpg";
@@ -63,6 +64,11 @@ const catalogData = [
         title: "Blood Moon",
         image: bloodMoon,
         to: "/books/blood-moon",
+      },
+      {
+        title: "October 32nd",
+        image: october32nd,
+        to: "/books/october-32nd",
       },
     ],
   },
