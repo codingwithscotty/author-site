@@ -2,6 +2,24 @@ import React from "react";
 
 const appearances = [
   {
+    date: "April 3, 2027",
+    title: "Small Town Underground Con",
+    venue: "Main Street Event Center",
+    addressLine1: "66 W Main Street",
+    addressLine2: "Waynesboro, PA 17268",
+    startDate: "2027-04-03",
+    endDate: "2027-04-03",
+  },
+  {
+    date: "August 21 - 22, 2027",
+    title: "Harrisburg Pop & Comic Con",
+    venue: "PA Farm Show Complex and Expo Center",
+    addressLine1: "1947 Gilmer Aly",
+    addressLine2: "Harrisburg, PA 17103",
+    startDate: "2027-08-21",
+    endDate: "2027-08-22",
+  },
+  {
     date: "October 15 - 17, 2027",
     title: "Carlisle Comic Con",
     venue: "Carlisle Expo Center",
